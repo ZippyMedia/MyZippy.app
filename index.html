@@ -14,5 +14,20 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+(function () {
+  var p = new URLSearchParams(window.location.search);
+  var keep = ['ref','charity','utm_source','utm_medium'];
+  var add = keep.filter(function (k) { return p.get(k); })
+    .map(function (k) { return k + '=' + encodeURIComponent(p.get(k)); }).join('&');
+  if (!add) return;
+  document.querySelectorAll('a[href*="app.myzippy.app/trial-signup"]').forEach(function (a) {
+    a.href += (a.href.indexOf('?') > -1 ? '&' : '?') + add;
+  });
+})();
+</script>
   </body>
 </html>
+
+
+
