@@ -57,7 +57,7 @@ export default function PaywallModal() {
         <div className="p-6">
           <div className="rounded-2xl p-4 mb-5 border" style={{ background: 'rgba(55,202,55,0.04)', borderColor: 'rgba(55,202,55,0.2)' }}>
             <div className="flex items-baseline gap-2 mb-1">
-              <span className="text-4xl font-bold text-slate-900">$497</span>
+              <span className="text-4xl font-bold text-slate-900">$297</span>
               <span className="text-slate-500 text-sm">/month</span>
             </div>
             <p className="text-xs text-slate-500">Everything you need to run your business on autopilot</p>
@@ -78,7 +78,7 @@ export default function PaywallModal() {
               className="w-full flex items-center justify-center gap-2 py-3.5 rounded-2xl text-white font-bold text-base transition-all hover:opacity-90 active:scale-[0.98]"
               style={{ background: 'linear-gradient(135deg, #37ca37, #188bf6)' }}
             >
-              Activate Now — $497/mo
+              Activate Now — $297/mo
               <ArrowRight size={18} />
             </a>
             <button
