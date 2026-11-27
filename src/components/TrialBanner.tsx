@@ -24,7 +24,7 @@ export default function TrialBanner() {
           style={{ background: 'linear-gradient(135deg, #39e639, #22a822)' }}
         >
           <Zap size={14} />
-          Activate Now — $497/mo
+          Activate Now — $297/mo
           <ArrowRight size={14} />
         </button>
       </div>
@@ -85,7 +85,7 @@ export default function TrialBanner() {
             style={{ background: 'linear-gradient(135deg, #37ca37, #22a822)' }}
           >
             <Zap size={14} className="flex-shrink-0" />
-            <span>Activate — $497<span className="font-normal opacity-80">/mo</span></span>
+            <span>Activate — $297<span className="font-normal opacity-80">/mo</span></span>
             <ArrowRight size={14} className="flex-shrink-0 group-hover:translate-x-0.5 transition-transform" />
           </button>
 
