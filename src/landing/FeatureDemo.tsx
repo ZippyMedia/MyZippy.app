@@ -191,11 +191,6 @@ export default function FeatureDemo() {
         began = true;
         utterance.current = u;
         setActive(i);
-        setStatus(`${fullTour ? "Section " + (i + 1) + " of " + tour.length + " · " : "Now playing · "}${tour[i].title}`);
-        startedOrRequested.current = true;
-        if (autoplayWatch.current !== null) clearTimeout(autoplayWatch.current);
-        // Prepare the next section while this one speaks, removing timer gaps.
-        if (fullTour && i + 1 < tour.length) speak(i + 1);
         const card = document.getElementById(tour[i].target);
         if (!card) return;
         const rect = card.getBoundingClientRect();
@@ -217,8 +212,8 @@ export default function FeatureDemo() {
           if (i === tour.length - 1) {
             setPlaying(false);
             utterance.current = null;
-            setStatus("Tour complete. Claim your prelaunch offer below, or replay anytime.");
-          }
+                      setStatus("Tour complete. Claim your prelaunch offer below, or replay anytime.");
+                  } else { speak(i + 1); }
         } else {
           setPlaying(false);
           utterance.current = null;
